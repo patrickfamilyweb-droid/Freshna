@@ -1,0 +1,7 @@
+{
+  "name": "Freshna - Smart Home Air Quality",
+  "description": "A premium smart home application that monitors air quality and automates room freshness for a pristine living environment.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
